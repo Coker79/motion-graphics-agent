@@ -43,7 +43,7 @@ These rules override anything older in this repo. Do not deviate unless the user
 
 ### 2. Formats and length (LOCKED)
 - Every story = one **16:9 long video (default 2.5–3 min; 2–3 fine; longer only if the story needs it)** + one **9:16 Short (25–50 s)** made from the same story.
-- **Mixed format (locked 2 Dec 2026):** Gemini-generated scene stills (cast sheets in assets/cast) + 2 Omni animated clips per Short; all assembly here. See CLAUDE.md.
+- **Mixed format (locked 2 Dec 2026):** Gemini-generated scene stills (cast sheets in assets/cast) + 1 Omni animated clip on the hook per Short (2nd clip only for strong instalments); all assembly here. See CLAUDE.md.
 - **All assembly happens here.** No video/avatar generation on ElevenLabs, vidIQ or elsewhere. George (settled default voice) is the narration; don't re-open the voice question.
 - **Standing order: every video (long and Short) ends with the like-and-subscribe CTA** — George line `assets/cta/cta.mp3` + animated Like/Subscribe end card (built into `tools/hookfirst.py`); description ends "Like and subscribe for more case files."
 - **"You" angle (locked):** scripts, titles and opening questions put the stakes on the viewer; titles are viewer-aimed questions.
