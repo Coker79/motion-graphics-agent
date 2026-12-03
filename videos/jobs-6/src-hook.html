@@ -164,7 +164,7 @@ function scene(t){if(t<T1){intro(t);return;}const u=t-VO;TT=u;SHAKE=0;x.save();
   beaver({x:300,y:1350,s:.7,mood:'smug',seed:4,armR:2.4});robot(400,1350,.5);acorn(220,1020,26,TT*2);hand('BETTER',300,760,60,'#1f6b2f');
   beaver({x:780,y:1350,s:.7,mood:'worry',seed:5});rr(880,1250,120,100,26,'rgba(225,242,255,.85)',INK,4);hand('WORSE',780,760,60,RED);
   if(v>2.88){const k=spring(v-2.88,14,.5);x.save();x.translate(W/2,520);x.rotate(-.06);x.scale(k,k);rr(-360,-56,720,112,14,'#fffaf0',RED,8);x.font='900 56px Sans';x.fillStyle=RED;x.textAlign='center';x.fillText('WHICH HALF ARE YOU?',0,20);x.restore();hit(v,2.88);}}
- x.restore();partTag(6);vignette();wipe(u);}
+ x.restore();partTag(5);vignette();wipe(u);}
 
 // ---------- captions (Hand, single line, timed to George) ----------
 const AL=__ALIGN__,ALI=__ALIGN_INTRO__;const WORDS=[];{let c2='',s2=null;[].forEach((ch,i)=>{if(ch===' '){if(c2)WORDS.push({w:c2,t:s2});c2='';s2=null;}else{if(s2===null)s2=ALI.character_start_times_seconds[i];c2+=ch;}});if(c2)WORDS.push({w:c2,t:s2});}{let cur='',st=null;AL.characters.forEach((ch,i)=>{if(ch===' '){if(cur)WORDS.push({w:cur,t:st+VO});cur='';st=null;}else{if(st===null)st=AL.character_start_times_seconds[i];cur+=ch;}});if(cur)WORDS.push({w:cur,t:st+VO});}

@@ -110,7 +110,7 @@ function scene(t){if(t<T1){intro(t);return;}const u=t-VO;SHAKE=0;[3.5,6.82,11.5,
  else if(u<25.89){[['NURSES',23.23],['BUILDERS',23.74],['DELIVERY DRIVERS',24.32]].forEach(([n,a],i)=>{if(u>a)pill(n,300+i*120,u-a,'#fff','#1f6b2f',54);});}
  else if(u<29.04){pill('The real question...',320,u-25.95,'#111','#fff',62);}
  else{pill('Will YOU have the new skills?',320,u-29.1,'#fff','#c0392b',58);}
- x.save();x.fillStyle='rgba(20,20,20,.75)';x.beginPath();x.roundRect(W/2-170,100,340,62,31);x.fill();x.font='900 34px Sans';x.fillStyle='#ffd84a';x.textAlign='center';x.fillText('AI JOBS • PART 5',W/2,143);x.restore();}
+ x.save();x.fillStyle='rgba(20,20,20,.75)';x.beginPath();x.roundRect(W/2-170,100,340,62,31);x.fill();x.font='900 34px Sans';x.fillStyle='#ffd84a';x.textAlign='center';x.fillText('AI JOBS • PART 7',W/2,143);x.restore();}
 
 // ---------- captions (Hand, single line, timed to George) ----------
 const AL=__ALIGN__,ALI=__ALIGN_INTRO__;const WORDS=[];{let c2='',s2=null;ALI.characters.forEach((ch,i)=>{if(ch===' '){if(c2)WORDS.push({w:c2,t:s2});c2='';s2=null;}else{if(s2===null)s2=ALI.character_start_times_seconds[i];c2+=ch;}});if(c2)WORDS.push({w:c2,t:s2});}{let cur='',st=null;AL.characters.forEach((ch,i)=>{if(ch===' '){if(cur)WORDS.push({w:cur,t:st+VO});cur='';st=null;}else{if(st===null)st=AL.character_start_times_seconds[i];cur+=ch;}});if(cur)WORDS.push({w:cur,t:st+VO});}

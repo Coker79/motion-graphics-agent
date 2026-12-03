@@ -160,7 +160,7 @@ function scene(t){if(t<T1){intro(t);return;}const u=t-VO;TT=u;SHAKE=0;x.save();
   ln(100,1050,980,1050,5,INK,1);ln(100,1400,980,1400,5,INK,2);beaver({x:lerp(160,420,race),y:1040,s:.5,mood:'worry',seed:5,walk:1});hand('ALONE',140,860,42,INK);
   beaver({x:lerp(160,840,race),y:1390,s:.5,mood:'smug',seed:6,walk:1});robot(lerp(260,940,race),1390,.4);hand('WITH AI',150,1210,42,'#1f6b2f');
   if(v>3.76){const k=spring(v-3.76,14,.5);x.save();x.translate(W/2,520);x.rotate(-.05);x.scale(k,k);rr(-380,-56,760,112,14,'#fffaf0',RED,8);x.font='900 44px Sans';x.fillStyle=RED;x.textAlign='center';x.fillText('REPLACED BY PEOPLE USING AI',0,20);x.restore();hit(v,3.76);}}
- x.restore();partTag(7);vignette();wipe(u);}
+ x.restore();partTag(6);vignette();wipe(u);}
 
 // ---------- captions (Hand, single line, timed to George) ----------
 const AL=__ALIGN__,ALI=__ALIGN_INTRO__;const WORDS=[];{let c2='',s2=null;ALI.characters.forEach((ch,i)=>{if(ch===' '){if(c2)WORDS.push({w:c2,t:s2});c2='';s2=null;}else{if(s2===null)s2=ALI.character_start_times_seconds[i];c2+=ch;}});if(c2)WORDS.push({w:c2,t:s2});}{let cur='',st=null;AL.characters.forEach((ch,i)=>{if(ch===' '){if(cur)WORDS.push({w:cur,t:st+VO});cur='';st=null;}else{if(st===null)st=AL.character_start_times_seconds[i];cur+=ch;}});if(cur)WORDS.push({w:cur,t:st+VO});}
