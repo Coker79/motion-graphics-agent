@@ -1,0 +1,25 @@
+# Pinned comments: post as the channel in Studio, then tap ⋮ → Pin
+
+## Thu 3 Dec, What Jobs Are Safe From AI? 🤖 (Part 3)
+This is Part 3 of our AI Jobs series 🤖 Follow so you don't miss Part 4 tomorrow: is your degree still worth it? 🎓
+Which job do you think AI can NEVER replace? 👇
+
+## Fri 4 Dec, Is Your Degree Still Worth It? 🎓 (Part 4)
+Part 4 of our AI Jobs series 🎓 Follow for Part 5 tomorrow: is YOUR job one of the 40% exposed to AI?
+Would you still get the same degree today? Yes or no 👇
+
+## Sat 5 Dec, Is Your Job One of the 40%? 🤖 (Part 5)
+Part 5 of our AI Jobs series 🤖 Follow for Part 6 tomorrow: how to make your job AI-proof 🛡️
+Which half are you in, better or worse? 👇
+
+## Sun 6 Dec, How to Make Your Job AI-Proof 🛡️ (Part 6)
+Part 6 of our AI Jobs series 🛡️ Follow for Part 7 tomorrow: will there still be jobs for you?
+Which skill are you learning this year? 👇
+
+## Mon 7 Dec, Will There Still Be Jobs for You? 🤔 (Part 7)
+Part 7 of our AI Jobs series 🤔 Follow for Part 8, coming soon.
+Are you more worried or more excited about AI and jobs? 👇
+
+## Already live (pin these now too)
+- AI Is Taking Jobs. So Who's Left to Buy Anything?: "Part 1 of our AI Jobs series 🤖 Follow, a new part drops every day. If AI takes the jobs, who's left to buy anything? 👇"
+- Which Jobs Will AI Replace First?: "Part 2 of our AI Jobs series 🤖 Follow so you don't miss the rest. Is your job on this list? 👇"

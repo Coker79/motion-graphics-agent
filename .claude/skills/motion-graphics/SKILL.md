@@ -46,6 +46,7 @@ These rules override anything older in this repo. Do not deviate unless the user
 - **Mixed format (locked 2 Dec 2026):** Gemini-generated scene stills (cast sheets in assets/cast) + 1 Omni animated clip on the hook per Short (2nd clip only for strong instalments); all assembly here. See CLAUDE.md.
 - **All assembly happens here.** No video/avatar generation on ElevenLabs, vidIQ or elsewhere. George (settled default voice) is the narration; don't re-open the voice question.
 - **Standing order: every video (long and Short) ends with the like-and-subscribe CTA** — George line `assets/cta/cta.mp3` + animated Like/Subscribe end card (built into `tools/hookfirst.py`); description ends "Like and subscribe for more case files."
+- **Pinned comment (locked):** prepare a pinned comment per Short in uploads/pinned-comments.md (series hook + follow ask + question).
 - **Title formula (locked):** ≤45 chars, number or "How X became Y", "you" question, one emoji; search phrase early in description.
 - **"You" angle (locked):** scripts, titles and opening questions put the stakes on the viewer; titles are viewer-aimed questions.
 - **Shorts are hook-first: no Phil intro** (Phil only as a 1.4 s end card), bold pop captions, curiosity-question descriptions — see CLAUDE.md; use `tools/hookfirst.py`.
