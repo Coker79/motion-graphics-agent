@@ -44,3 +44,22 @@ Which half are you in? 👇
 ## Reply plan (10 minutes a day, biggest growth lever on a small account)
 Reply to 3–5 big AI / finance / jobs accounts within the first hour of their posts, with a useful fact, not a link. Example reply:
 "The IMF puts it at ~40% of jobs exposed, 60% in rich countries. Exposure isn't the same as replacement, though. About half could get more productive."
+
+---
+# Fri 4 Dec — Part 4 (post at 3 pm New York time)
+Video: upload ../../videos/degree/degree-final.mp4 natively
+
+Is your degree still worth it? 🎓
+
+Recent college grads are MORE likely to be unemployed than the average US worker: 5.2% vs 4.0%.
+And 42% work jobs that don't even need a degree. (NY Fed)
+
+Now AI is hitting the entry-level work grads used to start with.
+
+Before you borrow for one, ask: will AI do this job before I graduate?
+
+(Reply under it, with image 04-degree.png:)
+Part 4 of our AI Jobs series 👉 youtube.com/@TheEfficiencyEdge-k4r
+
+# Evening question (optional)
+Would you still get the same degree if you started today? Yes or no 👇
