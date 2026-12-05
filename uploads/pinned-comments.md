@@ -26,3 +26,6 @@ Are you more worried or more excited about AI and jobs? 👇
 
 ## Tue 8 Dec, POV: You Trained the AI That Replaced You 🤖 (Part 8)
 Part 8 of our AI Jobs series 🤖 Follow for Part 9. Would you train the AI that could replace you? 👇
+
+## Wed 9 Dec, How $4.5 Billion Vanished From a Country 🕵️ (Dirty Money Files #1)
+Dirty Money Files #1 🕵️ Follow for #2: the bank branch that moved €200 billion. Should banks be punished harder for this? 👇
