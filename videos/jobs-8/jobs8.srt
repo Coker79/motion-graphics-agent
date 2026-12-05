@@ -1,0 +1,80 @@
+1
+00:00:00,150 --> 00:00:02,600
+POV: your boss asks you to
+
+2
+00:00:02,600 --> 00:00:04,225
+help train the new system.
+
+3
+00:00:04,225 --> 00:00:06,013
+You show it every shortcut,
+
+4
+00:00:06,013 --> 00:00:07,220
+every customer,
+
+5
+00:00:07,220 --> 00:00:09,448
+every trick you learned in years.
+
+6
+00:00:09,844 --> 00:00:10,994
+A few months later,
+
+7
+00:00:10,994 --> 00:00:12,896
+the system is doing your job.
+
+8
+00:00:13,107 --> 00:00:14,812
+This isn't a movie plot.
+
+9
+00:00:15,115 --> 00:00:16,601
+In 2024,
+
+10
+00:00:16,601 --> 00:00:18,599
+the payments company Klarna said its
+
+11
+00:00:18,599 --> 00:00:20,526
+AI assistant was doing the work
+
+12
+00:00:20,526 --> 00:00:23,055
+of seven hundred customer service agents.
+
+13
+00:00:23,707 --> 00:00:26,598
+Salesforce's CEO said AI helped cut
+
+14
+00:00:26,598 --> 00:00:28,572
+its support staff from about nine
+
+15
+00:00:28,572 --> 00:00:30,451
+thousand to five thousand.
+
+16
+00:00:30,754 --> 00:00:32,089
+So the next time you're asked
+
+17
+00:00:32,089 --> 00:00:33,564
+to train the new system,
+
+18
+00:00:33,564 --> 00:00:36,037
+ask one question: what's my job
+
+19
+00:00:36,037 --> 00:00:37,464
+after it learns?
+
+20
+00:00:38,800 --> 00:00:41,900
+Like and subscribe for more case files like this.
+

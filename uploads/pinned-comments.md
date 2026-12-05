@@ -23,3 +23,6 @@ Are you more worried or more excited about AI and jobs? 👇
 ## Already live (pin these now too)
 - AI Is Taking Jobs. So Who's Left to Buy Anything?: "Part 1 of our AI Jobs series 🤖 Follow, a new part drops every day. If AI takes the jobs, who's left to buy anything? 👇"
 - Which Jobs Will AI Replace First?: "Part 2 of our AI Jobs series 🤖 Follow so you don't miss the rest. Is your job on this list? 👇"
+
+## Tue 8 Dec, POV: You Trained the AI That Replaced You 🤖 (Part 8)
+Part 8 of our AI Jobs series 🤖 Follow for Part 9. Would you train the AI that could replace you? 👇
