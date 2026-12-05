@@ -63,3 +63,17 @@ Part 4 of our AI Jobs series 👉 youtube.com/@TheEfficiencyEdge-k4r
 
 # Evening question (optional)
 Would you still get the same degree if you started today? Yes or no 👇
+
+---
+# Sat 5 Dec — Part 5 (3 pm New York time)
+Video: ../../videos/jobs-6/jobs6-final.mp4
+Is your job one of the 40%? 🤖
+
+The IMF says almost 40% of jobs worldwide are exposed to AI. In rich countries like the US, it's about 60%.
+
+Exposed doesn't mean gone: about half could get BETTER with AI.
+The other half? Less demand, lower pay, or no job at all.
+
+Which half are you in? 👇
+
+(Reply with 05-forty.png:) Part 5 of our AI Jobs series 👉 youtube.com/@TheEfficiencyEdge-k4r
