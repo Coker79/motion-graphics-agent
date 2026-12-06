@@ -77,3 +77,19 @@ The other half? Less demand, lower pay, or no job at all.
 Which half are you in? 👇
 
 (Reply with 05-forty.png:) Part 5 of our AI Jobs series 👉 youtube.com/@TheEfficiencyEdge-k4r
+
+---
+# Sun 6 Dec — Part 6 (3 pm New York time)
+Video: ../../videos/jobs-7/jobs7-final.mp4
+How to make your job AI-proof 🛡️
+
+The World Economic Forum says 39% of the skills you use at work will change by 2030.
+
+What employers want most:
+1️⃣ Analytical thinking: solving what AI gets wrong
+2️⃣ Resilience & flexibility
+⚡ Fastest-growing: knowing how to use AI itself
+
+You won't be replaced by a robot. You'll be replaced by someone using one.
+
+(Reply with 06-aiproof.png:) Binge the whole AI Jobs series 👉 youtube.com/playlist?list=PLB-CKNBHNXNo
