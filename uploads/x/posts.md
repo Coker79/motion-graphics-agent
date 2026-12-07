@@ -93,3 +93,18 @@ What employers want most:
 You won't be replaced by a robot. You'll be replaced by someone using one.
 
 (Reply with 06-aiproof.png:) Binge the whole AI Jobs series 👉 youtube.com/playlist?list=PLB-CKNBHNXNo
+
+---
+# Mon 7 Dec — Part 7 (3 pm New York time)
+Video: ../../videos/jobs-5/jobs5-final.mp4
+Will there still be jobs for you? 🤔
+
+By 2030, 92 million jobs are expected to disappear. That's the scary number.
+
+The one nobody shares: 170 million NEW jobs are expected too. (World Economic Forum)
+
+AI specialists and data analysts, but also nurses, builders and delivery drivers.
+
+The real question isn't whether there'll be jobs. It's whether you'll have the skills for them.
+
+(Reply with 07-jobs-future.png:) Binge the whole AI Jobs series 👉 youtube.com/playlist?list=PLB-CKNBHNXNo
