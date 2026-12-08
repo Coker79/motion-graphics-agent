@@ -48,6 +48,7 @@ These rules override anything older in this repo. Do not deviate unless the user
 - **Standing order: every video (long and Short) ends with the like-and-subscribe CTA** — George line `assets/cta/cta.mp3` + animated Like/Subscribe end card (built into `tools/hookfirst.py`); description ends "Like and subscribe for more case files."
 - **Dirty Money Files (locked third format):** proven money-laundering cases only, sourced, no how-to, allegations labelled, case-file stickman style.
 - **Map money Shorts (locked second format):** GeoGlobeTales-style money-geography on code-drawn maps via map-animation skill; "Why/How" titles OK; AI Jobs stays main series.
+- **No re-uploads (locked):** never delete+re-upload a scheduled/live Short; edit metadata only.
 - **Pinned comment (locked):** prepare a pinned comment per Short in uploads/pinned-comments.md (series hook + follow ask + question).
 - **Title formula (locked):** ≤45 chars, number or "How X became Y", "you" question, one emoji; search phrase early in description.
 - **"You" angle (locked):** scripts, titles and opening questions put the stakes on the viewer; titles are viewer-aimed questions.
