@@ -35,3 +35,6 @@ Map Money #1 🇨🇭 Follow for more "why is this country rich?" stories. Which
 
 ## AI Jobs Part 9 (DdEfWxkdxLw), live Fri 11 Dec 3 pm NY
 This is Part 9 of our AI Jobs series 🤖 Follow so you don't miss Part 10. Would your boss refill YOUR seat, or try software first? 👇
+
+## AI Jobs Part 10 (dWzRbe64oug), live Sat 12 Dec 3 pm NY
+This is Part 10 of our AI Jobs series 🤖 Follow so you don't miss Part 11. If your boss ran this test tomorrow, would you pass? 👇
