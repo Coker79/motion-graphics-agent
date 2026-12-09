@@ -32,3 +32,6 @@ Dirty Money Files #1 🕵️ Follow for #2: the bank branch that moved €200 bi
 
 ## Thu 10 Dec, Why Is Switzerland So Rich? 🇨🇭 (Map Money #1)
 Map Money #1 🇨🇭 Follow for more "why is this country rich?" stories. Which country should we do next? 👇
+
+## AI Jobs Part 9 (DdEfWxkdxLw), live Fri 11 Dec 3 pm NY
+This is Part 9 of our AI Jobs series 🤖 Follow so you don't miss Part 10. Would your boss refill YOUR seat, or try software first? 👇
