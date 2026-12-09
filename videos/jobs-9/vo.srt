@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:01,463
+Nobody fires you.
+
+2
+00:00:01,463 --> 00:00:03,297
+Your job simply stops being hired
+
+3
+00:00:03,297 --> 00:00:04,027
+for.
+
+4
+00:00:04,423 --> 00:00:05,689
+In 2023,
+
+5
+00:00:05,689 --> 00:00:08,301
+IBM's chief executive said 30 percent
+
+6
+00:00:08,301 --> 00:00:10,879
+of 26,000 back-office roles could be
+
+7
+00:00:10,879 --> 00:00:13,315
+replaced by AI within five years.
+
+8
+00:00:13,526 --> 00:00:16,208
+That is about 7,800 jobs,
+
+9
+00:00:16,208 --> 00:00:18,992
+starting with routine human-resources work.
+
+10
+00:00:19,296 --> 00:00:20,850
+No dramatic layoff.
+
+11
+00:00:20,991 --> 00:00:22,349
+A vacancy opens,
+
+12
+00:00:22,349 --> 00:00:24,346
+finance asks whether software can do
+
+13
+00:00:24,346 --> 00:00:24,706
+it,
+
+14
+00:00:24,706 --> 00:00:26,388
+and the chair stays empty.
+
+15
+00:00:26,529 --> 00:00:27,829
+If your work is forms,
+
+16
+00:00:27,829 --> 00:00:29,977
+approvals and repeated answers,
+
+17
+00:00:29,977 --> 00:00:31,984
+would your boss refill your seat?
+
+18
+00:00:32,125 --> 00:00:33,901
+Part 10: the boss who made
+
+19
+00:00:33,901 --> 00:00:36,523
+AI prove itself before hiring you.
+
