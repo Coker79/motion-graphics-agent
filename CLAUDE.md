@@ -20,3 +20,4 @@ Locked essentials (do not deviate unless the user explicitly asks):
 - House style: stickman characters (B1 hand-drawn) acting inside the documentary "case file" world (aged paper, clippings, stamps, red-string maps), tense score with voice 14–16 dB above music, word captions, `.srt` subtitles.
 - **Standard route:** code-drawn hybrid style rendered here (minutes, no extra credits). No Blender/make-short or paid video generation unless the user explicitly asks for it.
 - User approves the script, the rendered videos, and the final upload details. Publish via `tools/yt.py` at 3 pm New York time.
+- **Muse (from 9 Dec 2026):** the user's Muse assistant handles X posts & engagement (no more X kits from me unless asked) and can also render/upload Shorts. Muse gets George narration from me (MP3 + word timings) — never asks the user to record. Coordinate the schedule: check what Muse has booked before scheduling a day.
