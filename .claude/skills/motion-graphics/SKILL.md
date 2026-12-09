@@ -72,3 +72,5 @@ These rules override anything older in this repo. Do not deviate unless the user
 
 ### 5. YouTube connection
 - `python3 tools/yt.py` (me, upload, thumbnail, captions, update, get, analytics). Secrets in ~/.config/efficiency-edge/ (never in the repo). Full sign-in `token-full.json` (Desktop client + PKCE; user pastes the localhost redirect URL) covers upload, captions and analytics. Testing-mode sign-ins can expire after ~7 days: re-auth by generating a new PKCE URL (redirect http://localhost:8765). vidIQ is now only for trend research (credits are scarce).
+
+- **AI Jobs standard (locked 9 Dec 2026):** from Part 9, every AI Jobs Short uses the stickman case-file style (bright, simple first frame), a threat/POV hook about the viewer (POV box readable from frame 1, "POV" not spoken), a real story with real numbers (named companies, figures), ~30–38 s, and a spoken next-part tease before the CTA. Cast/AI-art styles are tests only. Evidence: Part 8 POV 700 views in 5.6 h, 123.5% avg viewed; Jobs 1–2 (1.3k/1.2k) same style; AI-art Part 7 got 9.
