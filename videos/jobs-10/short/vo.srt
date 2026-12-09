@@ -1,0 +1,80 @@
+1
+00:00:00,000 --> 00:00:01,974
+Before your manager can hire help,
+
+2
+00:00:01,974 --> 00:00:03,715
+they must prove AI cannot do
+
+3
+00:00:03,715 --> 00:00:04,596
+the job.
+
+4
+00:00:04,737 --> 00:00:06,409
+In April 2025,
+
+5
+00:00:06,409 --> 00:00:09,079
+Shopify chief executive Tobi Lütke told
+
+6
+00:00:09,079 --> 00:00:12,574
+its roughly 8,100 staff: before asking
+
+7
+00:00:12,574 --> 00:00:13,711
+for more headcount,
+
+8
+00:00:13,711 --> 00:00:15,325
+show why AI can't do the
+
+9
+00:00:15,325 --> 00:00:16,090
+work.
+
+10
+00:00:16,173 --> 00:00:17,833
+AI use is now a baseline
+
+11
+00:00:17,833 --> 00:00:19,015
+expectation.
+
+12
+00:00:19,098 --> 00:00:21,072
+So a vacancy is not approved
+
+13
+00:00:21,072 --> 00:00:22,823
+because the team is stretched.
+
+14
+00:00:22,964 --> 00:00:24,820
+Only if AI can't do it.
+
+15
+00:00:25,124 --> 00:00:26,471
+If your boss ran that test
+
+16
+00:00:26,471 --> 00:00:27,132
+tomorrow,
+
+17
+00:00:27,132 --> 00:00:28,119
+would you pass,
+
+18
+00:00:28,119 --> 00:00:29,870
+or would AI take the seat?
+
+19
+00:00:30,012 --> 00:00:33,309
+Part 11: when AI-first means contractors
+
+20
+00:00:33,309 --> 00:00:34,526
+go first.
+
