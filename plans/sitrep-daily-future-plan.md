@@ -1,4 +1,4 @@
-# Future plan: Sitrep Daily (2nd channel) — PARKED
+# Future plan: Sitrep Daily — MERGED into Global Gambit (name confirmed 10 Dec 2026); kept for its assets
 
 Saved 10 Dec 2026. Status: **not launched**. Original draft (brand sheet + master prompt V2.1) lives in the user's claude.ai chat; this file is the adjusted plan.
 

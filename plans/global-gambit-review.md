@@ -7,7 +7,7 @@ Concept: high-end geopolitical/historical analysis — modern conflict data + hi
 ## Decision: one channel, not two
 Global Gambit and Sitrep Daily target the same audience and topics; running both splits effort and cannibalises views. Merge:
 - **Name/brand:** Global Gambit (broader than naval-only: energy, trade, history; chess brand is distinctive; 2 scripts already exist). Keep Sitrep Daily's best assets as segments/series inside it: "Power vs / Hardware vs" naval Shorts, data-overlay style, verification rules.
-- Sitrep Daily's palette/brand sheet stays as a fallback if the user prefers that name.
+- **Name confirmed by the user (10 Dec 2026): Global Gambit.** Sitrep Daily is retired as a channel name; its assets live on as series/segments.
 
 ## Changes vs the draft
 - **No avatar** (no Higgsfield, no HeyGen) — narrator voice (ElevenLabs, distinct from other channels) over code-drawn war-room visuals: animated maps (map-animation skill — already proven on Map Money), shipping lanes, chokepoints, timelines, data cards. Built here, executed by Muse.
