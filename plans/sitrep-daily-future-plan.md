@@ -23,3 +23,6 @@ Launch only once The Efficiency Edge has momentum, e.g. Shorts regularly 1k+ vie
 ## Open questions for then
 - Which narrator voice; upgrade ElevenLabs plan.
 - Echoes of Yesterday (user's other channel idea) — compare before choosing launch order.
+
+## Channel pipeline (user, 10 Dec 2026)
+After Sitrep Daily, review the user's other drafted channels one at a time (Echoes of Yesterday first, then any others), each with the same check: niche/ad-rate fit, workload, reuse of our pipeline (no paid avatar tools; built here, executed by Muse), risk, launch trigger.
