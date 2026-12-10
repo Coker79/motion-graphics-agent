@@ -41,3 +41,6 @@ This is Part 10 of our AI Jobs series 🤖 Follow so you don't miss Part 11. If 
 
 ## AI Jobs Part 11 (DmD-l9X71oI), live Sun 13 Dec 3 pm NY
 This is Part 11 of our AI Jobs series 🤖 Follow so you don't miss Part 12. Do you work contract? Do you feel safe? 👇
+
+## AI Jobs Part 12 (wFIlBzg_RKk), live Mon 14 Dec 3 pm NY
+This is Part 12 of our AI Jobs series 🤖 Follow so you don't miss Part 13. Would you trust AI with your money, or demand a human? 👇
