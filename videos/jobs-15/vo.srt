@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:01,683
+Your job could vanish even while
+
+2
+00:00:01,683 --> 00:00:03,435
+your company keeps hiring.
+
+3
+00:00:03,831 --> 00:00:05,457
+In May 2025,
+
+4
+00:00:05,457 --> 00:00:07,964
+CrowdStrike said about five hundred roles,
+
+5
+00:00:07,964 --> 00:00:09,868
+roughly five percent of its workforce,
+
+6
+00:00:09,868 --> 00:00:10,912
+would go.
+
+7
+00:00:11,215 --> 00:00:13,874
+Chief executive George Kurtz told staff:
+
+8
+00:00:13,874 --> 00:00:15,812
+AI flattens our hiring curve,
+
+9
+00:00:15,812 --> 00:00:17,889
+and helps us innovate faster.
+
+10
+00:00:18,100 --> 00:00:19,713
+Yet hiring would continue,
+
+11
+00:00:19,713 --> 00:00:23,253
+mainly in customer-facing and product-engineering roles.
+
+12
+00:00:23,463 --> 00:00:24,833
+So the question is not whether
+
+13
+00:00:24,833 --> 00:00:26,145
+the company grows.
+
+14
+00:00:26,145 --> 00:00:27,527
+It is whether your role still
+
+15
+00:00:27,527 --> 00:00:28,663
+needs a human.
+
+16
+00:00:28,804 --> 00:00:30,962
+Would your job survive that test?
+
+17
+00:00:31,475 --> 00:00:33,924
+Part 16: the homework-help firm that
+
+18
+00:00:33,924 --> 00:00:36,258
+cut forty-five percent after AI hit
+
+19
+00:00:36,258 --> 00:00:37,405
+its traffic.
+
