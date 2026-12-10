@@ -53,3 +53,6 @@ This is Part 14 of our AI Jobs series 🤖 Follow so you don't miss Part 15. If 
 
 ## AI Jobs Part 15 (RnipEGOHpKg), live Thu 17 Dec 3 pm NY
 This is Part 15 of our AI Jobs series 🤖 Follow so you don't miss Part 16. Does your role still need a human? 👇
+
+## AI Jobs Part 16 (dKYYKhbMLKg), live Fri 18 Dec 3 pm NY
+This is Part 16 of our AI Jobs series 🤖 Follow so you don't miss Part 17. Could AI stop customers reaching YOUR employer? 👇
