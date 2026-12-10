@@ -22,5 +22,5 @@ Real footage exists (user or a collaborator films builds), or it's re-scoped int
 2. Echoes of Yesterday — next (plans/echoes-of-yesterday-review.md).
 3. Mechanics Lab — (plans/mechanics-lab-review.md).
 4. The Liminal Hour — (plans/liminal-hour-review.md).
-5. Sitrep Daily — (plans/sitrep-daily-future-plan.md). Global Gambit (geopolitics, not yet reviewed) likely merges into this.
+5. Sitrep Daily — (plans/sitrep-daily-future-plan.md). Global Gambit (geopolitics): no draft found (10 Dec) — folded into Sitrep Daily; revisit only if a draft turns up.
 6. Grain & Glory — parked (this file).
