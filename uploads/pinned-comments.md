@@ -45,5 +45,8 @@ This is Part 11 of our AI Jobs series 🤖 Follow so you don't miss Part 12. Do 
 ## AI Jobs Part 12 (wFIlBzg_RKk), live Mon 14 Dec 3 pm NY
 This is Part 12 of our AI Jobs series 🤖 Follow so you don't miss Part 13. Would you trust AI with your money, or demand a human? 👇
 
-## AI Jobs Part 13 (Fn1yxvCOYso), live Tue 15 Dec 3 pm NY
+## AI Jobs Part 13 (BSLSvIRGONI), live Tue 15 Dec 3 pm NY
 This is Part 13 of our AI Jobs series 🤖 Follow so you don't miss Part 14. If your boss blamed AI, would you push back? 👇
+
+## AI Jobs Part 14 (u4EK5_8RZWk), live Wed 16 Dec 3 pm NY
+This is Part 14 of our AI Jobs series 🤖 Follow so you don't miss Part 15. If your company went AI-first tomorrow, would you be kept? 👇
