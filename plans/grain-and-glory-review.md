@@ -17,10 +17,10 @@ Park at the bottom of the list. It does not fit our "built here, no paid generat
 ## Only viable if
 Real footage exists (user or a collaborator films builds), or it's re-scoped into a code-drawn format (e.g. animated "how it's made / wood science" explainers) — which is a different channel.
 
-## Channel queue (updated 10 Dec 2026)
+## Channel queue (final, 10 Dec 2026)
 1. The Efficiency Edge — running.
 2. Echoes of Yesterday — next (plans/echoes-of-yesterday-review.md).
 3. Mechanics Lab — (plans/mechanics-lab-review.md).
 4. The Liminal Hour — (plans/liminal-hour-review.md).
-5. Sitrep Daily — (plans/sitrep-daily-future-plan.md). Global Gambit (geopolitics): no draft found (10 Dec) — folded into Sitrep Daily; revisit only if a draft turns up.
+5. Global Gambit (merged with Sitrep Daily, one geopolitics channel) — (plans/global-gambit-review.md, plans/sitrep-daily-future-plan.md).
 6. Grain & Glory — parked (this file).
