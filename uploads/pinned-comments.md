@@ -50,3 +50,6 @@ This is Part 13 of our AI Jobs series 🤖 Follow so you don't miss Part 14. If 
 
 ## AI Jobs Part 14 (u4EK5_8RZWk), live Wed 16 Dec 3 pm NY
 This is Part 14 of our AI Jobs series 🤖 Follow so you don't miss Part 15. If your company went AI-first tomorrow, would you be kept? 👇
+
+## AI Jobs Part 15 (RnipEGOHpKg), live Thu 17 Dec 3 pm NY
+This is Part 15 of our AI Jobs series 🤖 Follow so you don't miss Part 16. Does your role still need a human? 👇
