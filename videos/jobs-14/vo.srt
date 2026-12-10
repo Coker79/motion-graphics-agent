@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:02,055
+Your freelance platform could cut its
+
+2
+00:00:02,055 --> 00:00:04,665
+own staff to become AI-first.
+
+3
+00:00:05,062 --> 00:00:06,920
+In September 2025,
+
+4
+00:00:06,920 --> 00:00:08,475
+Fiverr said it would part ways
+
+5
+00:00:08,475 --> 00:00:10,077
+with about two hundred fifty team
+
+6
+00:00:10,077 --> 00:00:10,890
+members,
+
+7
+00:00:10,890 --> 00:00:13,315
+roughly thirty percent of its workforce.
+
+8
+00:00:13,827 --> 00:00:16,312
+Chief executive Micha Kaufman called it
+
+9
+00:00:16,312 --> 00:00:18,495
+a painful reset: a leaner,
+
+10
+00:00:18,495 --> 00:00:19,633
+faster company,
+
+11
+00:00:19,633 --> 00:00:21,014
+fewer management layers,
+
+12
+00:00:21,014 --> 00:00:23,393
+and AI-focused infrastructure.
+
+13
+00:00:23,603 --> 00:00:25,635
+The marketplace built on human gigs
+
+14
+00:00:25,635 --> 00:00:27,841
+was reorganising around AI.
+
+15
+00:00:27,841 --> 00:00:30,535
+If your workplace went AI-first tomorrow,
+
+16
+00:00:30,535 --> 00:00:31,625
+would you be kept,
+
+17
+00:00:31,625 --> 00:00:32,634
+or cut?
+
+18
+00:00:33,146 --> 00:00:36,095
+Part 15: the cybersecurity firm that
+
+19
+00:00:36,095 --> 00:00:38,752
+said AI flattened its hiring curve.
+
