@@ -38,3 +38,6 @@ This is Part 9 of our AI Jobs series 🤖 Follow so you don't miss Part 10. Woul
 
 ## AI Jobs Part 10 (dWzRbe64oug), live Sat 12 Dec 3 pm NY
 This is Part 10 of our AI Jobs series 🤖 Follow so you don't miss Part 11. If your boss ran this test tomorrow, would you pass? 👇
+
+## AI Jobs Part 11 (DmD-l9X71oI), live Sun 13 Dec 3 pm NY
+This is Part 11 of our AI Jobs series 🤖 Follow so you don't miss Part 12. Do you work contract? Do you feel safe? 👇
