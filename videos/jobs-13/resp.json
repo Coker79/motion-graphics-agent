@@ -1,0 +1,1 @@
+{"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This request exceeds your quota of 40000. You have 163 credits remaining, while 227 credits are required for this request.","status":"quota_exceeded","request_id":"c054bd73baea1b97887b4c90229ff807"}}
