@@ -20,6 +20,7 @@ Real footage exists (user or a collaborator films builds), or it's re-scoped int
 ## Channel queue (as of 10 Dec 2026)
 1. The Efficiency Edge — running.
 2. Echoes of Yesterday — next (plans/echoes-of-yesterday-review.md).
-3. Sitrep Daily — after Echoes (plans/sitrep-daily-future-plan.md).
-4. To review: Mechanics Lab (aerospace), Global Gambit (geopolitics — overlaps Sitrep Daily + Map Money; consider merging).
-5. Grain & Glory — parked (this file).
+3. The Liminal Hour — after Echoes (plans/liminal-hour-review.md).
+4. Sitrep Daily — after Liminal Hour (plans/sitrep-daily-future-plan.md).
+5. To review: Mechanics Lab (aerospace), Global Gambit (geopolitics — overlaps Sitrep Daily + Map Money; consider merging).
+6. Grain & Glory — parked (this file).
