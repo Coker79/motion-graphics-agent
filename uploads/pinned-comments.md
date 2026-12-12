@@ -56,3 +56,6 @@ This is Part 15 of our AI Jobs series 🤖 Follow so you don't miss Part 16. Doe
 
 ## AI Jobs Part 16 (dKYYKhbMLKg), live Fri 18 Dec 3 pm NY
 This is Part 16 of our AI Jobs series 🤖 Follow so you don't miss Part 17. Could AI stop customers reaching YOUR employer? 👇
+
+## Is Your Job on AI's Hit List? (standalone, template-breaker), live Thu 17 Dec 3 pm NY
+Which side is YOUR job on: words & screens, or hands & people? 👇
