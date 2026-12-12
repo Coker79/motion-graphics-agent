@@ -59,3 +59,5 @@ This is Part 16 of our AI Jobs series 🤖 Follow so you don't miss Part 17. Cou
 
 ## Is Your Job on AI's Hit List? (standalone, template-breaker), live Thu 17 Dec 3 pm NY
 Which side is YOUR job on: words & screens, or hands & people? 👇
+
+Note: Studio web uploads inherit channel default tags (old Jamie Dimon / JPMorgan / Citrini / Nvidia set). Fixed on cML_B-_W5Xc 12 Dec.
