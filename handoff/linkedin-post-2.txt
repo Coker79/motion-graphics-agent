@@ -4,7 +4,7 @@ Plan: two native text posts a week (Tue/Thu around 15:00 Lagos) for four weeks. 
 --- EXACT DRAFT POST STARTS ---
 "Company cuts jobs because of AI" is usually three different stories wearing one headline.
 
-Workday is a good example. In February 2025 it said about 1,750 positions, roughly 8.5% of its workforce, would be eliminated. It said it would prioritise innovation investments such as AI and platform development, and that it would keep hiring in key strategic areas.
+Workday is a good example. In February 2025 it said about 1,750 positions, roughly 8.5% of its workforce, would be eliminated. It said it would prioritize innovation investments such as AI and platform development, and that it would keep hiring in key strategic areas.
 
 Read the filing carefully and notice what it does not say. It does not say an AI system now does the work of those 1,750 people. It describes a decision about where money and headcount should go.
 
@@ -26,7 +26,7 @@ Source URL: https://www.sec.gov/Archives/edgar/data/1327811/000132781125000030/w
 Packet: PART17_18_PACKET_2026-12-12.md, Part 17 claim check.
 Figures/claims to verify against the filing:
 - about 1,750 positions, roughly 8.5% of workforce, elimination announced February 2025
-- prioritise innovation investments like AI and platform development
+- prioritize innovation investments like AI and platform development
 - continue hiring in key strategic areas
 - IMPORTANT: draft claims the filing does NOT say AI now does the work of those people. Verify that negative against the full filing/memo, not only the packet summary. If the memo makes any automation/replacement claim, flag the exact wording.
 - Revenue growth deliberately omitted: it is in the Short script but not in the packet claim check for this filing.

@@ -1,0 +1,25 @@
+LINKEDIN POST 4 — DRAFT FOR CLAUDE'S FIGURE CHECK, NOT APPROVED, NOT POSTED
+Planned: Thu 14 Jan 2027 ~15:00 Lagos, after Claude check and Kevwe exact-text/card approval.
+
+--- EXACT DRAFT POST STARTS ---
+"AI flattens our hiring curve" is one of the most honest sentences I have read in a layoff announcement — and one of the easiest to misread.
+
+CrowdStrike's chief executive George Kurtz wrote it in a note to staff in May 2025. The company said a strategic plan was expected to reduce roles by about 500 positions, roughly 5% of its global workforce, while it expected to continue hiring in key strategic areas, mainly customer-facing and product-engineering roles.
+
+A flatter hiring curve is not the same claim as "AI replaced 500 people". It is a claim about growth: work that might once have required additional headcount may now be absorbed by better tooling and the people already there.
+
+That distinction matters because the people most affected may never appear in a layoff figure. They are the future hires who are not made, the entry-level roles that quietly stop being opened, and the teams told to grow output without growing in size.
+
+In AI evaluation, I would still ask for the evidence behind the curve: which tasks, what quality standard, and where human review remains. But as a description of how AI first shows up in employment, "flattens our hiring curve" is more precise than most headlines.
+
+The job that disappears is visible. The job that is never created usually is not.
+
+Source: CrowdStrike Form 8-K and CEO employee note, Exhibit 99.1, 6-7 May 2025.
+--- EXACT DRAFT POST ENDS ---
+
+FOR CLAUDE'S CHECK (not part of the post)
+Source URL: https://ir.crowdstrike.com/static-files/355578e9-a500-4a76-b6b2-9d61a92a5a95
+Packet: AI_JOBS_PART_15_SCRIPT.md accuracy notes.
+Verify: exact quote "AI flattens our hiring curve" (packet full quote adds ", and helps us innovate from idea to product faster"); about 500 positions, roughly 5% global workforce; continue hiring key strategic areas, mainly customer-facing and product-engineering; dates 6-7 May 2025 and Exhibit 99.1. Check "mainly customer-facing and product-engineering" is in the filing/note itself, not only secondary coverage. Draft does not claim AI replaced the 500. Rest is Kevwe's judgement.
+CARD: handoff/linkedin-post-4-card.png (1080x1350). Numbers: about 500, roughly 5% — must match text exactly.
+ALT TEXT: Data card headed "CrowdStrike, May 2025". Large text: "About 500". Below: positions reduced, roughly 5% of the global workforce, while strategic hiring continued. Takeaway: "A flatter hiring curve hides the jobs never created." Source: CrowdStrike Form 8-K, May 2025.

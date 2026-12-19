@@ -4,7 +4,7 @@ Plan: two native text posts a week (Tue/Thu around 15:00 Lagos) for four weeks. 
 --- EXACT DRAFT POST STARTS ---
 The most useful AI-and-jobs document I have read is one where the headline number cancels itself out.
 
-In July 2024, Intuit told staff that about 1,800 people — roughly 10% of its workforce — would leave. In the same memo, it said it planned to hire about 1,800 people, mainly in engineering, product and customer-facing roles, and expected overall headcount to grow.
+In July 2024, Intuit told staff that about 1,800 people — roughly 10% of its workforce — would leave. In the same memo, it said it planned to hire about 1,800 people, mainly in engineering, product and customer-facing roles, and expected overall headcount to grow in FY25 and beyond.
 
 Two details matter more than the symmetry. Intuit said this was not cost-cutting, and about 1,050 of the departures were people it described as not meeting expectations. At the same time, it was accelerating investment in data and AI.
 

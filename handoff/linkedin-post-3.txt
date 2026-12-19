@@ -1,0 +1,25 @@
+LINKEDIN POST 3 — DRAFT FOR CLAUDE'S FIGURE CHECK, NOT APPROVED, NOT POSTED
+Planned: Tue 12 Jan 2027 ~15:00 Lagos, after Claude check and Kevwe exact-text/card approval.
+
+--- EXACT DRAFT POST STARTS ---
+Most people ask whether AI can do their job. Chegg is a reminder to ask a second question: can AI stop customers reaching your employer?
+
+In October 2025, Chegg said a restructuring was expected to affect about 388 employees, roughly 45% of its current workforce. Its own explanation was direct: "The new realities of AI and reduced traffic from Google to content publishers have led to a significant decline in Chegg's traffic and revenue."
+
+Notice the mechanism. This was not a claim that a model had been tested and found able to do 388 people's work. The pressure arrived through demand. If an answer reaches a student before the company does, the company can lose the visit, the subscription and eventually the headcount — without automating a single internal role.
+
+I evaluate AI systems, so I am used to asking whether output is correct. But correctness is only one risk. Distribution is another. A product can be accurate, well built and still be bypassed.
+
+That is why I think workers should look at two things, not one: how automatable their tasks are, and how dependent their employer is on traffic or attention it does not control.
+
+The second risk rarely appears in a job description. It can still decide whether the job exists.
+
+Source: Chegg Form 8-K and press release, 27 October 2025.
+--- EXACT DRAFT POST ENDS ---
+
+FOR CLAUDE'S CHECK (not part of the post)
+Source URL: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001364954/d8609b24-4176-492e-9ea4-5f43f091ea15.pdf
+Packet: AI_JOBS_PART_16_SCRIPT.md accuracy notes.
+Verify: about 388 employees/roles; roughly/about 45% of current workforce; announced plan wording ("expected to affect"); exact quoted sentence; date 27 Oct 2025. Draft does not claim AI replaced the 388 roles or name a Google product. Rest is Kevwe's judgement.
+CARD: handoff/linkedin-post-3-card.png (1080x1350). Numbers: about 388, roughly 45% — must match text exactly.
+ALT TEXT: Data card headed "Chegg, October 2025". Large text: "About 388". Below: employees expected to be affected, roughly 45% of the current workforce. Takeaway: "AI can cut demand before it cuts tasks." Source: Chegg Form 8-K, 27 October 2025.
