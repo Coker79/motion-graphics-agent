@@ -11,7 +11,7 @@ File: ai-jobs-part8.mp4 (Bertie has it) | YouTube 1Nhiqb2Uo2E "POV: You Trained 
 Caption:
 From our AI Jobs case files: one company said its AI assistant was doing the work of 700 customer-service agents. 🤖 Could AI do your job?
 
-AI automation is absorbing routine, screen-based work in customer service, data entry, coding and content writing. The defence: build skills AI can't do, learn to use AI tools before they use you, and create an income AI can't take.
+In 2024, Klarna said its AI assistant was doing the work of 700 customer-service agents. The people who trained the system were training their replacement.
 For education only, not financial or career advice.
 Follow for more case files.
 #AIJobs #futureofwork #artificialintelligence #customerservice
@@ -21,7 +21,7 @@ File: handoff/part02-render.mp4 | YouTube ewOpeiPS6Lw "Which Jobs Will AI Replac
 Caption:
 From our AI Jobs case files: which jobs will AI replace first? Not the ones you think. 🤖 Is your job on the list?
 
-Routine, screen-based roles are being hit first — data entry, customer service, basic coding and content writing. The smart move: build skills AI can't copy, and learn to use AI tools before they use you.
+Salesforce's CEO said AI let the company cut support staff from about 9,000 to about 5,000, and a Stanford study found young workers in the most AI-exposed jobs saw employment fall 13%. The first rung of the ladder is disappearing.
 For education only, not financial or career advice.
 Follow for more case files.
 #AIJobs #futureofwork #artificialintelligence #jobsecurity
@@ -37,20 +37,19 @@ Follow for more case files.
 #AIJobs #futureofwork #artificialintelligence #careeradvice
 
 ## Fri 25 Dec — Part 6, Instagram + TikTok
-File: handoff/part06-render.mp4 | YouTube wOXAquPYAWg "What If Your Degree Becomes Worthless?"
+File: handoff/part06-render.mp4 | YouTube wOXAquPYAWg "How to Make Your Job AI-Proof 🛡️" (file replaced by Claude commit ce6b347; old file was Part 5)
 Caption:
-From our AI Jobs case files: what if your degree becomes worthless? 🤖 Is a degree still worth it?
+From our AI Jobs case files: how do you make your job AI-proof? 🛡️ The World Economic Forum says almost 40% of the skills workers use today will change by 2030. The skills employers want most: analytical thinking, resilience, and knowing how to use AI itself. Are you building them?
 
-AI automation is hitting graduates too, from coding and content writing to data entry and customer service. A degree alone no longer guarantees job security — pair it with skills AI can't do.
 For education only, not financial or career advice.
 Follow for more case files.
-#AIJobs #futureofwork #artificialintelligence #education
+#AIJobs #futureofwork #artificialintelligence #careeradvice
 
 ## Sat 26 Dec — Part 1 ONLY if MP4 is on Kevwe's Mac, otherwise rest
 File: TBC on Mac | YouTube 2KjRSJ89FJ0
-FLAG FOR CLAUDE: Studio title reads "AI Is Taking Jobs. So Who's Left Standing?" — Kevwe referred to "Who's Left to Buy Anything?". Confirm same video/file before use.
+Title API-confirmed by Claude: "AI Is Taking Jobs. So Who's Left to Buy Anything?" ("Who's Left Standing" was a Studio misread).
 Caption:
-From our AI Jobs case files: AI is taking jobs — so who's left standing? 🤖 Is your job safe from AI?
+From our AI Jobs case files: AI is taking jobs — so who's left to buy anything? 🤖 Is your job safe from AI?
 
 From customer service and data entry to coding and content writing, AI replacing jobs is happening faster than most people realise. The people who learn to work with AI and build skills AI can't copy will come out ahead.
 For education only, not financial or career advice.
@@ -60,4 +59,4 @@ Follow for more case files.
 ## Notes for Claude
 - Parts 1-3 and 6 are early broad topics, not named-company cases; "case files" wording is Kevwe's instruction — call it if you disagree.
 - On-video teases may promise a next part that does not follow in this order; captions make no "tomorrow" promise.
-- Nothing scheduled until your check passes.
+- Claude checked 19 Dec 2026; fixes applied; Part 3 passed as written. Scheduling authorised, no re-check needed.
