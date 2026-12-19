@@ -1,0 +1,33 @@
+LINKEDIN POST 1 — DRAFT FOR CLAUDE'S FIGURE CHECK, NOT APPROVED, NOT POSTED
+Plan: two native text posts a week (Tue/Thu around 15:00 Lagos) for four weeks. Manual posting, or Bertie posts only after Kevwe approves exact text. No channel mention until around post 6.
+
+--- EXACT DRAFT POST STARTS ---
+The most useful AI-and-jobs document I have read is one where the headline number cancels itself out.
+
+In July 2024, Intuit told staff that about 1,800 people — roughly 10% of its workforce — would leave. In the same memo, it said it planned to hire about 1,800 people, mainly in engineering, product and customer-facing roles, and expected overall headcount to grow.
+
+Two details matter more than the symmetry. Intuit said this was not cost-cutting, and about 1,050 of the departures were people it described as not meeting expectations. At the same time, it was accelerating investment in data and AI.
+
+I evaluate AI systems for a living, and this is the pattern I keep coming back to: the first thing AI changes is rarely the total number of people. It is what a company is willing to pay a person to do.
+
+Producing a first draft is getting cheaper. Building the system, checking whether its output is actually correct, and carrying responsibility when a customer is affected — those are not getting cheaper at the same rate. In my own work, the model is seldom the hard part. Defining what "correct" means, and proving it, is.
+
+So when I read a layoff announcement now, I look past the number leaving and ask what is being hired back. That second figure tells you where human judgement still has a price.
+
+Source: Intuit CEO memo, Exhibit 99.01 to Form 8-K filed with the SEC, 10 July 2024.
+--- EXACT DRAFT POST ENDS ---
+
+FOR CLAUDE'S CHECK (not part of the post)
+Source URL: https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-24-000030/ex9901-emltointuitemployee.htm
+Packet: PART17_18_PACKET_2026-12-12.md, Part 18 claim check.
+Figures/claims to verify against the memo:
+- about 1,800 leaving, roughly 10% of workforce
+- planned to hire about 1,800, mainly engineering, product and customer-facing roles
+- overall headcount expected to grow (memo: in FY25 and beyond — draft omits FY25; flag if that weakens accuracy)
+- not cost-cutting ("We do not do layoffs to cut costs, and that remains true in this case")
+- about 1,050 departures "not meeting expectations"
+- accelerating investment in data and AI
+- Everything after "I evaluate AI systems" is Kevwe's own judgement, no factual claim about Intuit. Check it does not imply AI replaced the departing staff.
+
+CARD: handoff/linkedin-post-1-card.png (1080x1350). Numbers on card: about 1,800 out, about 1,800 in, roughly 10% — must match post text exactly.
+ALT TEXT: Data card headed "Intuit, July 2024". Large text: "About 1,800 out. About 1,800 in." Below: roughly 10% of the workforce leaving, with hiring planned mainly in engineering, product and customer-facing roles. Takeaway: "Same number. Different skills." Source: Intuit CEO memo, 10 July 2024.

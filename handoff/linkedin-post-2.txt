@@ -1,0 +1,36 @@
+LINKEDIN POST 2 — DRAFT FOR CLAUDE'S FIGURE CHECK, NOT APPROVED, NOT POSTED
+Plan: two native text posts a week (Tue/Thu around 15:00 Lagos) for four weeks. Manual posting, or Bertie posts only after Kevwe approves exact text. No channel mention until around post 6.
+
+--- EXACT DRAFT POST STARTS ---
+"Company cuts jobs because of AI" is usually three different stories wearing one headline.
+
+Workday is a good example. In February 2025 it said about 1,750 positions, roughly 8.5% of its workforce, would be eliminated. It said it would prioritise innovation investments such as AI and platform development, and that it would keep hiring in key strategic areas.
+
+Read the filing carefully and notice what it does not say. It does not say an AI system now does the work of those 1,750 people. It describes a decision about where money and headcount should go.
+
+Those are different claims, and in AI evaluation the difference is everything:
+
+1. Automation — a system performs a task to a standard someone has actually tested.
+2. Reallocation — a company moves budget towards AI, whether or not the system has proved itself yet.
+3. Performance — people leave for reasons that would have existed without AI at all.
+
+Most announcements mix all three, and most coverage reports only the first. That flatters the technology and misleads the people trying to plan a career around it.
+
+My own test is simple. If a company claims AI replaced work, I want to know what task, to what standard, checked by whom, and what happens when it is wrong. If nobody can answer that, it is a budget decision with an AI label on it.
+
+Source: Workday SEC filing and CEO memo, 5 February 2025.
+--- EXACT DRAFT POST ENDS ---
+
+FOR CLAUDE'S CHECK (not part of the post)
+Source URL: https://www.sec.gov/Archives/edgar/data/1327811/000132781125000030/wday-020525x991.htm
+Packet: PART17_18_PACKET_2026-12-12.md, Part 17 claim check.
+Figures/claims to verify against the filing:
+- about 1,750 positions, roughly 8.5% of workforce, elimination announced February 2025
+- prioritise innovation investments like AI and platform development
+- continue hiring in key strategic areas
+- IMPORTANT: draft claims the filing does NOT say AI now does the work of those people. Verify that negative against the full filing/memo, not only the packet summary. If the memo makes any automation/replacement claim, flag the exact wording.
+- Revenue growth deliberately omitted: it is in the Short script but not in the packet claim check for this filing.
+- The three-way distinction and closing test are Kevwe's own judgement.
+
+CARD: handoff/linkedin-post-2-card.png (1080x1350). Numbers on card: about 1,750, roughly 8.5% — must match post text exactly.
+ALT TEXT: Data card headed "Workday, February 2025". Large text: "About 1,750". Below: positions eliminated, roughly 8.5% of the workforce, while hiring continued in key strategic areas. Takeaway: "A budget decision is not proof of automation." Source: Workday SEC filing, 5 February 2025.
