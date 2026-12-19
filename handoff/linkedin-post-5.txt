@@ -1,0 +1,23 @@
+LINKEDIN POST 5 — DRAFT FOR CLAUDE'S CHECK, NOT APPROVED, NOT POSTED
+Planned: Tue 19 Jan 2027 ~15:00 Lagos.
+
+--- EXACT DRAFT POST STARTS ---
+Shopify did not announce that AI had replaced its staff. It did something I find more interesting: it changed who carries the burden of proof.
+
+In April 2025, chief executive Tobi Lütke told teams: "Before asking for more headcount and resources, teams must demonstrate why they cannot get what they want done using AI." Reflexive AI usage became a baseline expectation, and AI use would count in performance and peer reviews. Shopify had about 8,100 employees at the end of 2024.
+
+As someone who evaluates AI systems, I think this is a well-formed policy only if "demonstrate" means something testable.
+
+Demonstrate against what standard? A model producing an answer is not the same as a model producing the right answer, reliably, with the edge cases handled and someone accountable when it fails. If the test is a demo, AI will pass almost everything. If the test is quality over real work, the result is often narrower and more useful.
+
+That is the part most AI policies leave vague. They name the tool. They rarely name the acceptance criteria.
+
+A hiring request should not win because a team is busy. But an AI system should not win because it was impressive once, either. Both should have to pass a test someone wrote down in advance.
+
+Source: Shopify CEO Tobi Lütke memo, April 2025; employee figure from Shopify Form 10-K (about 8,100 employees as of 31 December 2024).
+--- EXACT DRAFT POST ENDS ---
+
+FOR CLAUDE'S CHECK (not part of the post)
+Packet: AI_JOBS_PART_10_SCRIPT.md accuracy notes. Memo quote via TechCrunch 7 Apr 2025 https://techcrunch.com/2025/04/07/shopify-ceo-tells-teams-to-consider-using-ai-before-growing-headcount/ — please verify quote, "reflexive AI usage is now a baseline expectation", performance/peer reviews against the memo as published by Lütke, not only TechCrunch. Verify about 8,100 employees 31 Dec 2024 in 10-K. Draft does not claim hiring freeze or firings.
+CARD: handoff/linkedin-post-5-card.png. Number: about 8,100 — must match text.
+ALT TEXT: Data card headed "Shopify, April 2025". Large text: "About 8,100". Below: employees at the end of 2024, told to demonstrate why AI could not do the work before asking for headcount. Takeaway: "Name the acceptance criteria, not just the tool." Source: Shopify CEO memo, April 2025.
