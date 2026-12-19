@@ -4,7 +4,7 @@ Planned: Thu 21 Jan 2027 ~15:00 Lagos. First light channel mention, no link.
 --- EXACT DRAFT POST STARTS ---
 Klarna is the case I use when someone tells me an AI deployment saved money, and stops there.
 
-In February 2024, Klarna said its AI assistant was handling two-thirds of customer service chats, the equivalent work of over 700 agents. Its SEC filing repeats that equivalent-work figure and puts 2024 cost savings at about $39 million.
+In February 2024, Klarna said its AI assistant was handling two-thirds of customer service chats, the equivalent work of 700 agents. Its SEC filing later put that at the work equivalent of over 700 full-time agents, and 2024 cost savings at about $39 million.
 
 Then, in May 2025, chief executive Sebastian Siemiatkowski admitted cost had been too predominant an evaluation factor, and that the result was lower quality. Klarna began recruiting human agents again, saying there would always be a human if a customer wanted one. The assistant was not switched off.
 
